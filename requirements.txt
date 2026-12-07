@@ -1,0 +1,6 @@
+python-telegram-bot[job-queue]
+geopy
+timezonefinder
+matplotlib
+openpyxl
+numpy
